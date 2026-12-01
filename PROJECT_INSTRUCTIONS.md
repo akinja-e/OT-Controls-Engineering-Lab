@@ -492,7 +492,7 @@ Implement:
 
 Use simulated Modbus TCP communications where appropriate.
 
-Keep the process and all control operations isolated. 
+Keep the process and all control operations isolated.
 
 Deliverables:
 
@@ -505,9 +505,9 @@ Deliverables:
 
 ---
 
-# 6. SHARED NETWORK AND IT I NFRASTRUCTURE 
+# 6. SHARED NETWORK AND IT INFRASTRUCTURE
 
-Both facilities must share a documented lab oratory infrastructure.
+Both facilities must share a documented laboratory infrastructure.
 
 Create separate logical networks for:
 
