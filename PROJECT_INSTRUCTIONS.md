@@ -492,7 +492,7 @@ Implement:
 
 Use simulated Modbus TCP communications where appropriate.
 
-Keep the process and all control operations isolated.Linux development tools
+Keep the process and all control operations isolated. 
 
 Deliverables:
 
@@ -505,9 +505,9 @@ Deliverables:
 
 ---
 
-# 6. SHARED NETWORK AND IT ILinux development toolsNFRASTRUCTURELinux development tools
+# 6. SHARED NETWORK AND IT I NFRASTRUCTURE 
 
-Both facilities must share a documented labLinux development toolsoratory infrastructure.
+Both facilities must share a documented lab oratory infrastructure.
 
 Create separate logical networks for:
 
