@@ -1,0 +1,6 @@
+<network>
+  <name>lab-bas</name>
+  <bridge name="virbr-bas" stp="on" delay="0"/>
+  <dns enable="no"/>
+  <ip address="10.10.30.5" netmask="255.255.255.0"/>
+</network>

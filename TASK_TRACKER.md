@@ -7,25 +7,27 @@ Tasks are marked complete only once implemented **and tested**.
 - [x] Architecture overview and communication paths
 - [x] Collect laptop specs (2026-12-01)
 - [x] Confirm KVM available (VT-x, /dev/kvm present)
-- [ ] Check host filesystem type (btrfs CoW)
-- [ ] Hardware inventory (laptop done; confirm sensor parts owned)
-- [ ] Software inventory with versions and licences verified
+- [x] Check host filesystem type (btrfs, 2026-12-01)
+- [x] Set No_COW on /var/lib/libvirt/images (verified with lsattr, C flag present, 2026-12-01)
+- [x] Hardware inventory (laptop + ESP32 owned; sensor parts not owned, Phase 5 shopping list drafted)
+- [ ] Software inventory (drafted `phase0/03_Software_Inventory.md`; Windows evals, Ignition Maker, BACpypes3 verified; others verified at install)
 - [x] D-002 hypervisor and D-007 sequencing settled (2026-12-01)
-- [ ] Settle D-005, D-008, D-009
-- [ ] VM layout and resource plan (drafted, awaiting Jae)
-- [ ] Network zones and IP addressing plan (drafted, awaiting Jae)
+- [x] D-001, D-003, D-005, D-008, D-009 accepted with roadmap approval (2026-12-04)
+- [x] VM layout and resource plan (2026-12-04)
+- [x] Network zones and IP addressing plan (2026-12-04)
 - [ ] MQTT topic structure (draft)
 - [x] GitHub repository created (akinja-e/OT-Controls-Engineering-Lab), verified by clone 2026-12-01
 - [x] Initial folder structure with VAV-101 skeleton (verified by clone 2026-12-01)
 - [x] Python dependencies installed (bacpypes3 0.1.0, paho-mqtt, pytest, python-dotenv), reported by Jae
 - [ ] Folder layout for remaining sites (01 IT infra, 03 SCADA, etc.) agreed
-- [ ] Development roadmap
+- [x] Development roadmap (`phase0/04_Roadmap_and_First_Milestone.md`, approved by Jae 2026-12-04)
 - [x] Initial README (in repo; to be expanded with architecture and safety statement)
-- [ ] First milestone agreed
+- [x] First milestone agreed (2026-12-04)
 
 ## Phase 1: Shared IT infrastructure and networking fundamentals
 _Split per D-007: 1a now (libvirt networks, win-client, Git), 1b after the VAV-101 YABE demo (pfSense, AD/DNS/DHCP/GPO, GLPI, backups)._
-- [ ] KVM/libvirt networks
+- [x] Install KVM/QEMU/libvirt/virt-manager and verify (verified 2026-12-04: libvirt group, libvirtd active, default net active+autostart, virt-host-validate PASS with 3 expected WARNs)
+- [x] Create `lab-bas` isolated network, host at 10.10.30.5 (verified by Jae 2026-12-04: net active+autostart, virbr-bas 10.10.30.5/24, connected route, ping OK)
 - [ ] Windows client VM (YABE, Wireshark)
 - [ ] pfSense and segmented networks
 - [ ] Windows Server: AD, DNS, DHCP, Group Policy, users and groups
